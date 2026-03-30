@@ -2,15 +2,15 @@ module.exports = function (api) {
   api.cache(true);
   let plugins = [];
 
+  plugins.push('react-native-worklets/plugin');
   plugins.push([
     'react-native-unistyles/plugin',
     {
-      autoProcessRoot: 'app',
-      autoProcessImports: ['~/components'],
+      root: './app',
+      autoProcessPaths: ['./components'],
+      autoProcessImports: ['@/components'],
     },
   ]);
-
-  plugins.push('react-native-worklets/plugin');
 
   return {
     presets: ['babel-preset-expo'],

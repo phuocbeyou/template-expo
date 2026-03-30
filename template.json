@@ -1,0 +1,8 @@
+{
+  "name": "expo-template-debt-flow",
+  "version": "1.0.0",
+  "description": "Premium Expo template with Unistyles and Zustand.",
+  "scripts": {
+    "post-init": "node ./scripts/post-init.js"
+  }
+}

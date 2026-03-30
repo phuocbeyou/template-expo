@@ -3,6 +3,12 @@ const sharedColors = {
   limedSpruce: '#38434D',
   cornflowerBlue: '#6366F1',
   astral: '#2E78B7',
+  gold: '#E3B53C',
+  inputBackground: '#1E1E1E',
+  placeholder: '#8E8E93',
+  divider: '#2C2C2E',
+  facebook: '#1877F2',
+  google: '#FFFFFF',
 } as const;
 
 export const lightTheme = {
