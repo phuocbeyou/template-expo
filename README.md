@@ -2,6 +2,23 @@
 
 Premium Expo template with Unistyles, Zustand, React Query, and React Hook Form.
 
+## 🛠️ Cách Sử Dụng Template Này
+
+Để tạo một dự án mới dựa trên template này, bạn chỉ cần chạy lệnh sau:
+
+```bash
+npx create-expo-app <TÊN_DỰ_ÁN> --template phuocbeyou/template-expo
+```
+
+### Tự Động Cấu Hình (Post-init)
+Sau khi cài đặt thành công, script `post-init.js` sẽ tự động thực hiện các đầu việc sau:
+1.  **Cập nhật `app.json`**: Đổi tên App, Slug, Scheme, Bundle Identifier (iOS) và Package Name (Android).
+2.  **Cập nhật `package.json`**: Thay đổi `name` của project.
+
+Sau đó, hãy di chuyển vào thư mục dự án và làm theo các bước cài đặt bên dưới.
+
+---
+
 ## 🚀 Hướng Dẫn Cài Đặt và Bắt Đầu
 
 ### 1. Yêu Cầu Hệ Thống
