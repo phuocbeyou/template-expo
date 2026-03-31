@@ -15,7 +15,29 @@ Sau khi cài đặt thành công, script `post-init.js` sẽ tự động thực
 1.  **Cập nhật `app.json`**: Đổi tên App, Slug, Scheme, Bundle Identifier (iOS) và Package Name (Android).
 2.  **Cập nhật `package.json`**: Thay đổi `name` của project.
 
-Sau đó, hãy di chuyển vào thư mục dự án và làm theo các bước cài đặt bên dưới.
+Nếu bạn muốn chạy lại lệnh này thủ công (ví dụ sau khi đổi tên thư mục), hãy dùng:
+```bash
+pnpm post-init
+```
+
+### 🎨 Tùy Chỉnh Logo & Màn Hình Chào (Splash)
+Để thay đổi bộ nhận diện thương hiệu cho dự án:
+
+1. **Thay đổi file ảnh trong `assets/`**:
+   - **App Icon**: Thay thế file `assets/icon.png` (1024x1024 px).
+   - **Splash Screen**: Thay thế file `assets/splash.png` (Ảnh lớn, ví dụ: 1284x2778 px).
+   - **Android Adaptive Icon**: Thay thế file `assets/adaptive-icon.png` (1024x1024 px).
+
+2. **Cấu hình Màu nền Splash (`app.json`)**:
+   Mở `app.json` và cập nhật mã màu tại `expo.splash.backgroundColor`.
+
+3. **Cập nhật Native Code**:
+   Sau khi đổi ảnh hoặc màu sắc, hãy chạy lệnh sau để cập nhật vào thư mục `ios/` và `android/`:
+   ```bash
+   pnpm prebuild
+   ```
+
+💡 **Lưu ý**: Dự án đã tích hợp `expo-splash-screen` trong `app/_layout.tsx` để ngăn chặn việc màn hình chào bị tắt quá sớm trước khi ứng dụng sẵn sàng.
 
 ---
 
