@@ -68,7 +68,20 @@ Những biến quan trọng bạn cần cấu hình:
 - `EXPO_PUBLIC_AUTH_API_URL`: URL cho domain authentication.
 - `EXPO_PUBLIC_APP_ENV`: Môi trường ứng dụng (local, development, production).
 
-### 4. Chạy Dự Án
+### 4. Cấu Hình Hot Updater (OTA Updates)
+Dự án được tích hợp sẵn `hot-updater` (sử dụng Cloudflare Provider) để quản lý cập nhật OTA thay thế cho `expo-updates`.
+
+Bạn cần điền thông tin vào file `.env.hotupdater`:
+```bash
+HOT_UPDATER_CLOUDFLARE_R2_BUCKET_NAME=<tên_bucket>
+HOT_UPDATER_CLOUDFLARE_ACCOUNT_ID=<account_id>
+HOT_UPDATER_CLOUDFLARE_API_TOKEN=<api_token>
+HOT_UPDATER_CLOUDFLARE_D1_DATABASE_ID=<database_id>
+```
+
+> **Lưu ý**: Nhớ cập nhật lại `baseURL` trong file `app/_layout.tsx` bằng URL của Cloudflare Worker để app gọi API kiểm tra cập nhật.
+
+### 5. Chạy Dự Án
 Sử dụng các lệnh sau để khởi chạy ứng dụng:
 
 - **Chạy Expo Dev Client (Khuyên dùng):**
@@ -84,7 +97,7 @@ Sử dụng các lệnh sau để khởi chạy ứng dụng:
   pnpm android
   ```
 
-### 5. Lệnh Thường Dùng (Scripts)
+### 6. Lệnh Thường Dùng (Scripts)
 - `pnpm lint`: Kiểm tra code style với ESLint và Prettier.
 - `pnpm format`: Tự động sửa lỗi lint và định dạng lại code.
 - `pnpm prebuild`: Tạo lại thư mục `ios` và `android` cục bộ.
@@ -92,7 +105,7 @@ Sử dụng các lệnh sau để khởi chạy ứng dụng:
 - `pnpm build:preview`: Build APK/IPA để test thử nghiệm.
 - `pnpm build:prod`: Build ứng dụng chính thức lên Store.
 
-### 6. Cấu Trúc Thư Mục
+### 7. Cấu Trúc Thư Mục
 - `app/`: Thư mục chứa các màn hình và route chính (Expo Router).
 - `src/`: Chứa core logic, components, services, hooks, và config.
 - `store/`: Quản lý state toàn cục với Zustand.
